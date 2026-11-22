@@ -3,7 +3,7 @@
   "version": "2.0.0-rc0",
   "description": "",
   "homepage": "https://github.com/ilyaigpetrov/copy-unicode-urls#readme",
-  "main": "index.js",
+  "exports": "./src/bg/index.mjs",
   "scripts": {
     "start": "npm run clean; npm run build-pages; npm run build",
     "build": "./tasks/build.mjs",
@@ -21,8 +21,10 @@
   },
   "license": "ISC",
   "dependencies": {
+    "@reduxjs/toolkit": "^2.12.0"
   },
   "devDependencies": {
+    "@jspm/generator": "^2.16.3",
     "merge": "^2.1.1",
     "mri": "^1.2.0"
   }

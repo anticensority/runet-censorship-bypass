@@ -1,0 +1,16 @@
+{
+  "imports": {
+    "runet-censorship-bypass": "./src/bg/index.mjs"
+  },
+  "scopes": {
+    "./": {
+      "@reduxjs/toolkit": "./node_modules/@reduxjs/toolkit/dist/redux-toolkit.browser.mjs"
+    },
+    "./node_modules/@reduxjs/toolkit/": {
+      "immer": "./node_modules/immer/dist/immer.production.mjs",
+      "redux": "./node_modules/redux/dist/redux.mjs",
+      "redux-thunk": "./node_modules/redux-thunk/dist/redux-thunk.mjs",
+      "reselect": "./node_modules/reselect/dist/reselect.mjs"
+    }
+  }
+}
