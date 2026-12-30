@@ -2,8 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, master, my-changes ]
   pull_request:
+    branches: [ development, main, master ]
 
 jobs:
   python-tests:
